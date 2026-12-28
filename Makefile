@@ -1,6 +1,6 @@
 GLUON_BUILD_DIR := gluon-build
 GLUON_GIT_URL := https://github.com/freifunk-gluon/gluon.git
-GLUON_GIT_REF := v2025.1.3
+GLUON_GIT_REF := v2026.1
 
 PATCH_DIR := ${GLUON_BUILD_DIR}/site/patches
 SECRET_KEY_FILE ?= ${HOME}/.gluon-secret-key
@@ -24,6 +24,8 @@ GLUON_TARGETS ?= \
 	mvebu-cortexa53 \
 	mpc85xx-p1010 \
 	mpc85xx-p1020 \
+	qualcommax-ipq50xx \
+	qualcommax-ipq60xx \
 	qualcommax-ipq807x \
 	ramips-mt7620 \
 	ramips-mt7621 \
